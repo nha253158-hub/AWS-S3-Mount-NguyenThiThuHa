@@ -62,6 +62,8 @@ PS> rclone ls aws-demo:aws-folder
 PS> dir $HOME\s3data\aws-folder
 -a----   12/9/2026   3:16 PM    24   abc.txt
 ```
+![After](images/after_terminal.png)
+
 Cả `rclone ls` (hỏi qua giao thức S3) lẫn thư mục dữ liệu của bucket đều có `abc.txt`, chứng tỏ file thả vào thư mục mount ở local đã được upload lên storage S3.
 
 ## 6. Chuyển sang AWS S3 thật
